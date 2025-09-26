@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <main>
+
+        <section id="section-registration" class="w-full h-screen">
+            <div class="max-w-4xl mx-auto py-32 px-16 bg-red-100">
+                 <h1 class="font-bold text-3xl">Registration</h1>
+                 <p class="text-gray-600 mt-2">Ensure that all the data you enter is correct</p>
+
+                  <form action="" class="my-8">
+                      <div class="mb-6">
+                        <label for="" class="block text-medium mb-2.5">Full Name</label>
+                        <input type="text" name="full-name" id="fullname" class="border border-gray-400 w-full bg-white text-gray-600 rounded-sm">
+                      </div>
+
+                       <div class="mb-6">
+                        <label for="" class="block text-medium mb-2.5">Date of Birth</label>
+                        <input type="date" name="date-birth" id="datebirth" class="border border-gray-400 w-full bg-white text-gray-600 rounded-sm">
+                      </div>
+
+                      <div class="mb-6">
+                        <label for="" class="block text-medium mb-2.5">City</label>
+                        <select name="list-city" id="city" class="border border-gray-400 w-full bg-white text-gray-600 rounded-sm">
+                            <option selected>Select your city</option>
+                            <option value="Jakarta">Jakarta</option>
+                            <option value="Surakarta">Surakarta</option>
+                            <option value="Magetan">Magetan</option>
+                            <option value="Denokan">Denokan</option>
+                        </select>
+                     </div>
+
+                      <div class="mb-6">
+                        <label for="" class="block text-medium mb-2.5">City</label>
+                        
+                        <div class="flex gap-4">
+                            <!-- Opsi 1 -->
+                            <div class="flex items-center">
+                                 <input type="radio" name="radio-gender" id="gender-male" class="w-5 h-5">
+                                 <label for="gender-male" class="font-medium ps-2">Male</label>
+                            </div>
+                             <!-- Opsi 2 -->
+                            <div class="flex items-center">
+                                 <input type="radio" name="radio-gender" id="gender-female" class="w-5 h-5">
+                                 <label for="gender-female" class="font-medium ps-2">Female</label>
+                            </div>
+                        </div>
+                     </div>
+
+                    <div class="mb-6">
+                        <label for="" class="block text-medium mb-2.5">Hobby</label>
+                        <div class="grid grid-cols-3 gap-4">
+                            <div class="flex items-center gap-2 border border-gray-300 py-2 px-3 rounded-lg">
+                                <input type="checkbox" name="check-hobby" id="hobby" class="w-5 h-5">
+                                <label for="hobby-listening" class="w-full">Listening Music</label>
+                            </div>
+                         <div class="flex items-center gap-2 border border-gray-300 py-2 px-3 rounded-lg">
+                                <input type="checkbox" name="check-hobby" id="hobby" class="w-5 h-5">
+                                <label for="hobby-reading" class="w-full">Reading Book</label>
+                            </div>
+                         <div class="flex items-center gap-2 border border-gray-300 py-2 px-3 rounded-lg">
+                                <input type="checkbox" name="check-hobby" id="hobby" class="w-5 h-5">
+                                <label for="hobby-travelling" class="w-full">Travelling</label>
+                            </div>
+                        </div>
+                     </div>
+
+                     <button type="submit" class="w-full bg-indigo-500 text-white w-full text-sm py-2 hover:bg-indigo-600 cursor-pointer">Save</button>
+
+
+                  </form>
+
+            </div>
+        </section>
+    </main>
+</body>
+</html>
